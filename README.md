@@ -2,7 +2,7 @@
 
 # [Project Name]
 
-> A clean, minimal project template suitable for any programming language with interview-focused documentation and professional DevOps setup.
+> A clean, minimal project template for any programming language, with Docker, Make and CI already set up.
 
 <!-- Replace YOUR_USERNAME and YOUR_REPO with your actual GitHub username and repository name -->
 
@@ -19,7 +19,7 @@
 </p>
 </div>
 
-## 🚀 Quick Start
+## Quick Start
 
 1. **Use Template:** Click 'Use this template' button above to create your repository
 2. **Clone:** `git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git && cd YOUR_REPO`
@@ -27,7 +27,7 @@
 4. **Run:** `make run`
 5. **Test:** `make test`
 
-## 📋 Post-Template Checklist
+## Post-Template Checklist
 
 After creating your repository from this template, complete these steps:
 
@@ -45,23 +45,23 @@ After creating your repository from this template, complete these steps:
 
 ## Why This Template?
 
-This template is designed with professional software engineering and interview preparation in mind:
+What it includes, and why:
 
 ### Architectural Choices
 
-- **Docker Support**: Ensures "works on my machine" is never an excuse. Containerization demonstrates understanding of deployment consistency and modern DevOps practices
-- **Makefile Automation**: Provides a language-agnostic interface for common operations (build, test, run). Shows you understand build automation and developer experience
-- **Structured Folders**: Clear separation between source (`src/`) and tests (`tests/`) follows industry-standard practices
-- **CI/CD Pipeline**: GitHub Actions workflow demonstrates familiarity with automated testing and continuous integration
-- **Interview Documentation**: `INTERVIEW_NOTES.md` helps you articulate technical decisions during interviews
+- **Docker Support**: The project runs the same way on every machine
+- **Makefile Automation**: Provides a language-agnostic interface for common operations (build, test, run)
+- **Structured Folders**: Clear separation between source (`src/`) and tests (`tests/`)
+- **CI/CD Pipeline**: GitHub Actions workflow runs the tests automatically
+- **Interview Documentation**: `INTERVIEW_NOTES.md` is a place to write down technical decisions
 
-### Professional Polish
+### Other Details
 
-- **GitHub Actions Badges**: Immediately shows build status and project health
-- **Clear Documentation**: Professional READMEs signal that you can hand off projects effectively
-- **Copilot Integration**: `.github/copilot-instructions.md` shows you leverage AI tools strategically, not blindly
+- **GitHub Actions Badges**: Show the build status
+- **Clear Documentation**: A README structure that is ready to fill in
+- **Copilot Integration**: `.github/copilot-instructions.md` holds coding guidelines for GitHub Copilot
 
-## 📖 Usage Flow
+## Usage Flow
 
 ```
 1. Click "Use this template" → Creates your repository
@@ -110,7 +110,7 @@ make clean    # Clean build artifacts
 
 Customize these targets in the Makefile based on your specific technology stack.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 This is a language-agnostic template. Add badges for your specific stack:
 
